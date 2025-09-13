@@ -1,0 +1,15 @@
+# Compilación
+bin/
+obj/
+
+# Configuración de IDEs
+.vs/
+.vscode/
+
+# Archivos temporales de usuario
+*.user
+*.suo
+
+# Paquetes
+*.nupkg
+packages/
